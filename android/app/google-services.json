@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "534405897555",
+    "project_id": "gradbridge-e9adf",
+    "storage_bucket": "gradbridge-e9adf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534405897555:android:aadd3b627e73b0f7d5d5a6",
+        "android_client_info": {
+          "package_name": "com.example.gradbridge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqzoL9TziZ4Ry3rouMYIYlHiupwF2IlYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

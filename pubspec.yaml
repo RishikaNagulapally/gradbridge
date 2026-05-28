@@ -1,0 +1,70 @@
+name: gradbridge
+description: GradBridge - College Alumni & Career Networking Platform
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.27.1
+  firebase_auth: ^4.19.4
+  cloud_firestore: ^4.17.3
+  firebase_storage: ^11.7.7
+  firebase_messaging: ^14.9.2
+
+  # Google Sign-In
+  google_sign_in: ^6.2.1
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^14.1.4
+  url_launcher: ^6.3.0
+
+  # UI
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.3.1
+  image_picker: ^1.1.2
+  shimmer: ^3.0.0
+
+  # Cloudinary
+  cloudinary_public: ^0.21.0
+
+  # HTTP
+  http: ^1.2.1
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.4.0
+  timeago: ^3.6.1
+  shared_preferences: ^2.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.11
+  riverpod_generator: ^2.4.0
+
+  # App Icon Generator
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
